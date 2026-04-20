@@ -1,0 +1,10 @@
+-Add RuneForgeAI standard architecture boilerplate files, to improve vibe coding with this codebase.
+-Extensively map out this project.
+-Write extensive structural data files for this project according to the standards of Mythic Engineering (https://github.com/hrabanazviking/Mythic-Engineering).
+-Check for any bugs and document, and then fix, all using the standards of Mythic Engineering.
+-Integrate Mindspark ThoughtForge into this project in a way that enhances the intentions of this project, using Mythic Engineering methods (https://github.com/hrabanazviking/MindSpark_ThoughtForge).
+-Integrate WYRD Protocol into this project in a way that enhances the intentions of this project, using Mythic Engineering methods (https://github.com/hrabanazviking/WYRD-Protocol-World-Yielding-Real-time-Data-AI-world-model).
+-Come up with a massive plan according to the methods of Mythic Engineering, that greatly improve this project in ways in alignment with the original intentions of this project.
+-Using Mythic Engineering methods, make all code rebust, error resistant, bug proof, self healing, and modular, file location agnostic, and use APIs for internal communications.
+-Using Mythic Engineering methods make sure all code works amazingly, and fix anything that needs fixing or improving.
+-Contribute all improvements to the original project.
