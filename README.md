@@ -1,3 +1,12 @@
+RuneForgeAI is going to help develop this interesting project further by integrating the following projects into this one:
+
+(https://github.com/hrabanazviking/MindSpark_ThoughtForge)
+(https://github.com/hrabanazviking/WYRD-Protocol-World-Yielding-Real-time-Data-AI-world-model)
+
+Plus other inprovements.
+
+Then the improvements will be contributed back to the original project.
+
 # Whisperer on the Wrist 🤖💬
 
 Your private AI companion that lives on your wrist.  
